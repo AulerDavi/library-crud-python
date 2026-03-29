@@ -1,6 +1,6 @@
 # Library CRUD in Python
 
-A console-based CRUD system developed in Python for managing publishers and books using Object-Oriented Programming (OOP).
+A console-based CRUD system developed in Python for managing publishers and books using Object-Oriented Programming.
 
 This project was originally created as a college assignment and later expanded with additional CRUD features to make it more complete and practical.
 
