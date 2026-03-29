@@ -283,8 +283,7 @@ def listBooks(books: list):
 
 while True:
     print('=~' * 10, 'MENU', '~=' * 10)
-    entry = input
-    (
+    entry = input(
         '[1] - Register publisher | [2] - Register book\n'
         '[3] - Search publisher | [4] - Search book\n'
         '[5] - Edit publisher | [6] - Edit book\n'
